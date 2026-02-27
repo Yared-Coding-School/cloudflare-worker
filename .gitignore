@@ -1,0 +1,5 @@
+.env
+info.md
+node_modules
+.wrangler
+chunks.jsonl

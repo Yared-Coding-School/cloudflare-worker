@@ -1,0 +1,25 @@
+{
+  "name": "dm-ai-tutor-worker",
+  "version": "1.0.0",
+  "description": "RAG Backend on Cloudflare Workers",
+  "main": "src/index.ts",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240101.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^4.60.0"
+  },
+  "dependencies": {
+    "@cloudflare/ai": "^1.2.2",
+    "@langchain/cloudflare": "^1.0.1",
+    "@langchain/core": "^1.1.17",
+    "langchain": "^1.2.13"
+  }
+}

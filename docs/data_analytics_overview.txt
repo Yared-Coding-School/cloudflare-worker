@@ -1,0 +1,199 @@
+Title: Data Analysis Career Path - Complete Overview
+
+The Data Analysis Career Path at Yared Coding School equips students with comprehensive skills to transform raw data into actionable business intelligence, preparing them for high-demand roles in data-driven organizations across various industries.
+
+Core Focus Areas:
+- Data Wrangling and Cleaning: Preparing messy data for analysis
+- Statistical Analysis and Interpretation: Deriving meaningful insights from data
+- Data Visualization and Dashboard Creation: Communicating findings effectively
+- Database Management and SQL: Efficient data storage and retrieval
+- Business Intelligence Reporting: Supporting data-driven decision making
+- Python for Data Analysis: Advanced analytical programming
+
+Curriculum Structure:
+The path follows a progressive learning journey from fundamentals to advanced specialization:
+
+Foundation Level (Months 1-2):
+- Data Analysis Fundamentals and Process
+- Microsoft Excel for Business Analysis
+- Google Sheets and Collaborative Tools
+- Basic Statistics for Data Analysis
+- Data Ethics and Privacy Considerations
+
+Intermediate Level (Months 3-5):
+- Python Programming for Data Science:
+  * Python syntax and data structures
+  * pandas for data manipulation
+  * numpy for numerical computing
+  * matplotlib and seaborn for visualization
+
+- Database Management:
+  * SQL fundamentals and query optimization
+  * MySQL and PostgreSQL databases
+  * Database design and normalization
+  * ETL (Extract, Transform, Load) processes
+
+Advanced Level (Months 6-8):
+- Advanced Analytics:
+  * Statistical modeling and hypothesis testing
+  * Time series analysis and forecasting
+  * Data mining techniques
+  * Machine learning fundamentals
+
+- Business Intelligence Tools:
+  * Power BI for enterprise dashboards
+  * Advanced data visualization principles
+  * Interactive report development
+  * Data storytelling techniques
+
+- Specialized Applications:
+  * Financial data analysis
+  * Marketing analytics and customer insights
+  * Operations and supply chain analytics
+  * Social media and web analytics
+
+Key Tools & Technologies:
+- Programming: Python, Jupyter Notebook, JupyterLab
+- Data Manipulation: pandas, numpy, OpenPyXL
+- Databases: MySQL, PostgreSQL, SQLite
+- Visualization: Power BI, matplotlib, seaborn, Plotly
+- Spreadsheets: Microsoft Excel, Google Sheets
+- Development: VS Code, Git, GitHub
+- Statistical Analysis: scipy, statsmodels
+
+Sub-Courses & Specializations:
+
+1. Python Basics for Data Analysis
+   - Duration: 2 months
+   - Price: 9,000 ETB
+   - Focus: Beginner-friendly Python programming with data applications
+   - URL: https://www.yared-coding.com.et/courses/data-analysis/
+
+2. Advanced Python for Data Analysis
+   - Duration: 2 months
+   - Price: 12,000 ETB
+   - Focus: Master pandas, NumPy, and data visualization libraries
+   - URL: https://www.yared-coding.com.et/courses/data-analysis/
+
+3. MySQL Databases for Analysts
+   - Duration: 2 months
+   - Price: 9,000 ETB
+   - Focus: Database management, complex queries, and optimization
+   - URL: https://www.yared-coding.com.et/courses/data-analysis/
+
+4. Power BI for Business Intelligence
+   - Duration: 2 months
+   - Price: 11,000 ETB
+   - Focus: Professional dashboard creation and business reporting
+   - URL: https://www.yared-coding.com.et/courses/data-analysis/
+
+5. Data Analysis Full Professional Course
+   - Duration: 8 months
+   - Price: 40,000 ETB (complete path discount)
+   - Focus: End-to-end data analysis skills with portfolio development
+   - URL: https://www.yared-coding.com.et/courses/data-analysis/
+
+Learning Methodology:
+- Hands-On Projects: Real datasets from Ethiopian and international contexts
+- Case Study Analysis: Business problems from actual companies
+- Progressive Complexity: Starting with simple analysis to complex business intelligence
+- Industry Tools: Training on tools used by professional data analysts
+- Portfolio Development: Each student builds a comprehensive analysis portfolio
+- Data Storytelling: Emphasizing clear communication of insights
+
+Real-World Projects Students Build:
+- Sales Performance Dashboard for Retail Business
+- Customer Segmentation Analysis for Marketing
+- Financial Performance Tracking System
+- Operations Efficiency Analysis
+- Social Media Engagement Analytics
+- Market Research and Trend Analysis
+- Predictive Analysis for Business Forecasting
+- Automated Reporting Systems
+
+Industry Applications:
+- Business Intelligence across Ethiopian industries
+- Financial analysis for banking and insurance
+- Marketing analytics for digital campaigns
+- Operations optimization for manufacturing
+- Healthcare data analysis and reporting
+- Government and NGO program evaluation
+- E-commerce and retail analytics
+
+Career Outcomes:
+- Data Analyst
+- Business Intelligence Analyst
+- Data Visualization Specialist
+- Reporting Analyst
+- Market Research Analyst
+- Operations Analyst
+- Business Analyst
+- Data Insights Manager
+
+Job Ready Skills:
+- Data cleaning and preprocessing techniques
+- Statistical analysis and interpretation
+- SQL query writing and optimization
+- Python programming for data analysis
+- Advanced Excel and spreadsheet skills
+- Power BI dashboard development
+- Data visualization and storytelling
+- Business requirement analysis
+- Automated reporting systems
+
+Technical Competencies:
+- Proficiency in Python data ecosystem (pandas, numpy, matplotlib)
+- Advanced SQL for complex data retrieval
+- Power BI for enterprise-level reporting
+- Statistical analysis and hypothesis testing
+- Data quality assessment and validation
+- ETL process design and implementation
+- Data governance and best practices
+
+Support Systems:
+- Dedicated data analysis mentors
+- Regular project review sessions
+- Career coaching and interview preparation
+- Portfolio development guidance
+- Industry networking opportunities
+- Job placement assistance
+- Alumni network access
+
+Prerequisites:
+- Basic computer literacy
+- Analytical thinking mindset
+- No prior programming experience required
+- High school mathematics background
+- Dedication to 15-20 hours per week of study
+- Access to a computer and stable internet
+
+Graduation Requirements:
+- Completion of all core projects
+- Passing score on comprehensive assessment
+- Professional portfolio with 5+ analysis projects
+- Capstone project demonstrating end-to-end analysis skills
+- Active GitHub profile with code samples
+
+Pathway Completion:
+Upon completing the Data Analysis path, students receive:
+- Yared Coding School Data Analysis Professional Certificate
+- Comprehensive portfolio of analysis projects
+- Career readiness certification
+- Industry-recognized skills validation
+- Alumni network membership
+- Continuing education opportunities
+
+Industry Recognition:
+- Certifications trusted by Ethiopian employers
+- Skills aligned with international data analysis standards
+- Portfolio demonstrating practical analysis capabilities
+- Preparation for global remote work opportunities
+
+Registration & Enrollment:
+- Start Dates: Monthly cohort beginnings
+- Format: Online and in-person options available
+- Payment: Flexible payment plans and installment options
+- Support: Dedicated student success team
+- Next Cohort: Current availability on website
+
+The Data Analysis Career Path transforms students into proficient data professionals capable of driving business decisions through evidence-based insights, with skills applicable across Ethiopian and international job markets.

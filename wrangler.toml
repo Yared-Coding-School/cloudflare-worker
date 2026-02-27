@@ -1,0 +1,17 @@
+name = "dm-ai-tutor-worker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Enable Workers AI
+[ai]
+binding = "AI"
+
+# Enable Vectorize
+# NOTE: You must run `npx wrangler vectorize create dm-tutor-index` to generate the ID
+# Then replace the placeholder ID below.
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "dm-tutor-index"
+
+[browser]
+binding = "MYBROWSER"

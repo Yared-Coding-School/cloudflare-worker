@@ -1,0 +1,162 @@
+# Yared Coding — Ingestion Document for RAG (Updated)
+
+This file is a clean, ingestion-ready plaintext dataset meant to be directly indexed into your vector database. Each document chunk below follows a strict, machine-friendly format so the RAG pipeline can parse metadata and text easily.
+
+FORMAT SPEC (use this exact template for automated ingestion):
+
+---DOC_START---
+id: <uuid-or-slug>
+source_url: <full URL if public, or "private:/..." if private>
+title: <short title>
+author: <name or organization>
+published_date: <YYYY-MM-DD or null>
+language: <en | am>
+tags: <comma-separated tags>
+summary: <one-sentence summary>
+content:
+<full text content (no lines starting with '---DOC_' )>
+---DOC_END---
+
+---
+
+# Updated document chunks about Yared Coding School
+
+---
+
+---DOC_START---
+id: school_overview_en
+source_url: https://www.yared-coding.com.et/
+title: Yared Coding School — Complete Overview
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: school, overview, programs, courses, ethiopia
+summary: Yared Coding School is a tech training institute in Addis Ababa offering practical programs in software engineering, digital marketing, AI automation, and data analysis.
+content:
+Yared Coding School is a tech training institute located in Addis Ababa, Ethiopia, designed to help students launch careers in the local and international tech industry. The school offers practical, job-focused programs in high-demand fields including Software Engineering, Digital Marketing, AI and Automation, and Data Analysis. Classes are available both online and in-person at their campus in Megenagna, Addis Ababa. The school emphasizes a practical learning environment with hands-on projects and real-world application. Yared Coding provides career guidance and job-prep support, with course projects designed to be portfolio-ready to help graduates find relevant roles or freelance opportunities. The teaching approach focuses on breaking down complex concepts and integrates AI tools to make learning more efficient.
+---DOC_END---
+
+---DOC_START---
+id: programs_courses_en
+source_url: https://www.yared-coding.com.et/
+title: Yared Coding — Programs and Tools
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: programs, courses, tools, technologies, curriculum
+summary: Detailed breakdown of all programs with specific tools and technologies taught in each course.
+content:
+Yared Coding School offers four main programs with comprehensive toolkits:
+
+Software Engineering Program: Students learn VS Code, IntelliJ, Git, GitHub, Docker, Node.js, npm/yarn/pnpm, TypeScript, React, and Next.js. The curriculum covers full-stack development from fundamentals to deployment.
+
+Digital Marketing Program: Covers Google Ads, Meta Ads, LinkedIn Ads, YouTube Studio, Google Business, SEO, SEM, WIX, Canva, and CapCut. Focuses on practical campaign management and social media marketing.
+
+AI and Automation Program: Includes Python, Jupyter Notebook, N8N, APIs, Langgraph, PyTorch, TensorFlow, scikit-learn, Hugging Face Hub, and OpenAI API. Students build AI applications and automation workflows.
+
+Data Analysis Program: Teaches Python, pandas, numpy, matplotlib, MySQL, Power BI, Microsoft Excel, Google Sheets, PostgreSQL, and JupyterLab. Covers data manipulation, visualization, and business intelligence.
+
+All programs emphasize project-based learning with real-world applications and portfolio development.
+---DOC_END---
+
+---DOC_START---
+id: teaching_philosophy_en
+source_url: https://www.yared-coding.com.et/
+title: Teaching Philosophy and Methodology
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: teaching, methodology, philosophy, approach, learning
+summary: Yared Coding's practical teaching approach focused on real-world skills and career preparation.
+content:
+Yared Coding School emphasizes a practical and supportive learning environment to bridge the gap between education and employment. The teaching philosophy focuses on breaking down complex concepts into understandable components, hands-on projects, and real-world application. The methodology integrates AI tools to make learning more efficient and accessible. Courses are designed with clear motivation - explaining why each topic matters and how students will use it professionally. Learning is project-based with step-by-step guides that encourage portfolio-building. The school maintains flexible learning options with both online and in-person classes available. Career support includes job preparation guidance and ensuring all course projects are portfolio-ready to help graduates secure employment or freelance opportunities.
+---DOC_END---
+
+---DOC_START---
+id: founder_bio_en
+source_url: https://www.yared-coding.com.et/about
+title: Yared Kebede — Founder & Lead Instructor
+author: Yared Coding
+published_date: 2024-12-27
+language: en
+tags: founder, instructor, bio, expertise
+summary: Yared Kebede is a certified expert in Digital Marketing, Software Engineering, and Data Analytics who founded Yared Coding School.
+content:
+Yared Kebede is the founder and lead instructor at Yared Coding School. He is a certified expert in Digital Marketing, Software Engineering, and Data Analytics with practical experience across all four program areas offered by the school. Yared has trained over 2000 students in digital marketing, including influencers like Her-Smile (Hermela). His teaching approach prioritizes practical, project-based instruction with real-world applications. Beyond teaching, Yared develops educational tools and systems, including AI tutor applications using RAG architecture, full-stack banking projects, and mobile applications for the school. He focuses on creating course materials, live sessions, and hands-on assignments that prepare students for immediate employment in the tech industry.
+---DOC_START---
+id: career_support_en
+source_url: https://www.yared-coding.com.et/
+title: Career Support and Outcomes
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: career, employment, support, outcomes, portfolio
+summary: Yared Coding's career support services and employment outcomes for graduates.
+content:
+Yared Coding School provides comprehensive career support to help students transition into tech roles. The school offers career guidance and job preparation support, with all course projects specifically designed to be portfolio-ready. This approach helps graduates demonstrate practical skills to potential employers. The curriculum is structured to prepare students for freelancing opportunities, entry-level developer roles, digital marketing positions, data analysis jobs, and AI automation specialists. The school's location in Addis Ababa's tech hub at Megenagna provides networking opportunities with local and international tech companies. The practical, project-based learning ensures students graduate with demonstrable skills and completed projects that showcase their capabilities to employers in the growing Ethiopian and global tech markets.
+---DOC_END---
+
+---DOC_START---
+id: location_contact_en
+source_url: https://www.yared-coding.com.et/contact
+title: School Location and Contact Information
+author: Yared Coding
+published_date: null
+language: en
+tags: location, contact, address, ethiopia
+summary: Yared Coding School's physical location and contact details.
+content:
+Yared Coding School is located in Megenagna, Addis Ababa, Ethiopia. The school offers both online and in-person classes, providing flexibility for students across Ethiopia and internationally. For inquiries about courses, scheduling, or partnerships, prospective students can use the contact form on the official website at https://www.yared-coding.com.et/contact or email the school administration directly. The Megenagna campus serves as the primary physical location for in-person classes, workshops, and student meetings. Office hours and specific contact details including phone numbers and email addresses are available on the school's website and should be checked for the most current information before visiting or contacting the administration.
+---DOC_END---
+
+---DOC_START---
+id: program_software_engineering_en
+source_url: https://www.yared-coding.com.et/courses
+title: Software Engineering Program Details
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: software-engineering, web-development, programming
+summary: Comprehensive software engineering curriculum covering full-stack development.
+content:
+The Software Engineering program at Yared Coding School provides comprehensive training in modern web development. Students learn essential tools including VS Code, IntelliJ, Git, GitHub, and Docker for development workflow. The curriculum covers Node.js for server-side programming with package managers including npm, yarn, and pnpm. Frontend development focuses on TypeScript and React with Next.js for production applications. The program emphasizes practical full-stack project development, deployment strategies, and real-world application building. Students complete portfolio-ready projects that demonstrate proficiency in building scalable web applications, API development, and modern software architecture patterns. The course prepares graduates for roles as full-stack developers, frontend specialists, or backend engineers in the tech industry.
+---DOC_END---
+
+---DOC_START---
+id: program_digital_marketing_en
+source_url: https://www.yared-coding.com.et/courses
+title: Digital Marketing Program Details
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: digital-marketing, seo, social-media, advertising
+summary: Practical digital marketing training covering platforms, tools, and strategy.
+content:
+The Digital Marketing program at Yared Coding School covers comprehensive digital marketing strategies and practical platform skills. Students learn advertising platform management including Google Ads, Meta Ads (Facebook/Instagram), LinkedIn Ads, and YouTube Studio. The curriculum includes SEO (Search Engine Optimization) and SEM (Search Engine Marketing) fundamentals, Google Business profile management, and website building with WIX. Creative tools training covers Canva for graphic design and CapCut for video editing. The program focuses on practical campaign management, analytics interpretation, and performance tracking. Students develop complete marketing strategies and run actual campaigns, building portfolio evidence of their digital marketing capabilities. Graduates are prepared for roles as digital marketing specialists, social media managers, SEO analysts, or marketing agency professionals.
+---DOC_END---
+
+---DOC_START---
+id: program_ai_automation_en
+source_url: https://www.yared-coding.com.et/courses
+title: AI and Automation Program Details
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: ai, automation, machine-learning, python
+summary: AI development and automation engineering with modern tools and frameworks.
+content:
+The AI and Automation program at Yared Coding School trains students in artificial intelligence development and workflow automation. The curriculum begins with Python programming and Jupyter Notebook for data science and AI development. Students learn N8N for workflow automation and API integrations. Machine learning frameworks include PyTorch and TensorFlow for model development, with scikit-learn for traditional machine learning algorithms. The program covers Langgraph for AI agent development and Hugging Face Hub for pre-trained models. Students gain practical experience with OpenAI API integrations and build AI applications from concept to deployment. Projects include developing AI tutor systems, automation workflows, and intelligent applications that solve real-world problems. Graduates are prepared for roles as AI developers, automation engineers, or machine learning specialists.
+---DOC_END---
+
+---DOC_START---
+id: program_data_analysis_en
+source_url: https://www.yared-coding.com.et/courses
+title: Data Analysis Program Details
+author: Yared Coding
+published_date: 2025-01-01
+language: en
+tags: data-analysis, python, sql, visualization
+summary: Comprehensive data analysis training with Python, SQL, and business intelligence tools.
+content:
+The Data Analysis program at Yared Coding School provides complete training in data manipulation, analysis, and visualization. Students learn Python for data science with key libraries including pandas for data manipulation, numpy for numerical computing, and matplotlib for data visualization. Database skills cover both MySQL and PostgreSQL for data storage and querying. Business intelligence training includes Microsoft Excel, Google Sheets, and Power BI for dashboard creation and reporting. The program uses JupyterLab as the primary development environment for data analysis projects. Students work with real datasets to develop analytical skills, create meaningful visualizations, and generate actionable business insights. Graduates are prepared for roles as data analysts, business intelligence specialists, data visualization experts, or reporting analysts across various industries.
+---DOC_END---

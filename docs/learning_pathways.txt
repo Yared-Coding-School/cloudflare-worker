@@ -1,0 +1,92 @@
+Title: Learning Pathways at Yared Coding School
+
+Our courses are organized into four structured learning pathways, designed to take students from foundational concepts to advanced professional skills through progressive, project-based learning.
+
+Available Learning Pathways:
+
+1. Digital Marketing Career Path
+   - Course URL: https://www.yared-coding.com.et/courses/digital-marketing
+   - Core Focus: SEO optimization, social media marketing, analytics tracking, and advertising campaigns
+   - Key Tools: Google Ads, Meta Ads, LinkedIn Ads, YouTube Studio, SEO/SEM tools, WIX, Canva, CapCut
+   - Career Outcomes: Digital Marketing Specialist, Social Media Manager, SEO Analyst, Content Strategist
+   - Sub-Courses:
+        - Beginner Digital Marketing (10,000 ETB for 1.5 months)
+          Focus: Master foundational digital marketing skills including content creation, social media growth, and global sales strategies
+          URL: https://www.yared-coding.com.et/courses/digital-marketing/
+        - Advanced Digital Marketing (12,000 ETB for 1.5 months)
+          Focus: Scale campaigns with analytics and paid ads with
+          URL: https://www.yared-coding.com.et/courses/digital-marketing
+
+2. Software Engineering Career Path
+   - Course URL: https://www.yared-coding.com.et/courses/software-engineering
+   - Core Focus: Full-stack web development, modern frameworks, and deployment strategies
+   - Key Tools: VS Code, Git, GitHub, Docker, Node.js, TypeScript, React, Next.js
+   - Career Outcomes: Full-Stack Developer, Frontend Specialist, Backend Engineer, Web Application Developer
+   - Sub-Courses:
+        - Intro to CS (CS50) (6 weeks, 6,500 ETB/Month)
+          Focus: Harvard University's renowned introductory course
+          URL: https://www.yared-coding.com.et/courses/software-engineering
+        - Frontend Development (3 months, 6,000 ETB/Month)
+          Focus: Build interactive UIs with HTML, CSS, and JavaScript frameworks
+          URL: https://www.yared-coding.com.et/courses/software-engineering
+        - Backend Development (3 months, 6,500 ETB/Month)
+          Focus: Create robust servers, databases, and REST/GraphQL APIs
+          URL: https://www.yared-coding.com.et/courses/software-engineering
+        - Mobile App Development (2 months, 6,000 ETB/Month)
+          Focus: Build mobile apps with React Native
+          URL: https://www.yared-coding.com.et/courses/software-engineering
+        - Fullstack Development (5 months, 6,000 ETB/Month)
+          Focus: Integrate front and back ends and deploy full applications
+          URL: https://www.yared-coding.com.et/courses/software-engineering
+
+3. Data Analysis & AI Career Path
+   - Course URL: https://www.yared-coding.com.et/courses/data-analysis
+   - Core Focus: Data manipulation, visualization, machine learning, and AI applications
+   - Key Tools: Python, pandas, numpy, MySQL, Power BI, Excel, JupyterLab, PostgreSQL
+   - Career Outcomes: Data Analyst, Business Intelligence Specialist, Data Visualization Expert
+   - Sub-Courses:
+        - Python Basics (2 months, 9,000 ETB)
+          Focus: Beginner-friendly, hands-on Python training
+          URL: https://www.yared-coding.com.et/courses/data-analysis
+        - Advanced Python for Data Analysis (2 months, 9,000 ETB)
+          Focus: Master pandas, NumPy, and data visualization
+          URL: https://www.yared-coding.com.et/courses/data-analysis
+        - MySQL Databases (2 months, 9,000 ETB)
+          Focus: Manage relational data effectively
+          URL: https://www.yared-coding.com.et/courses/data-analysis
+        - Power BI for Business Intelligence (2 months, 10,000 ETB)
+          Focus: Build professional dashboards with Power BI
+          URL: https://www.yared-coding.com.et/courses/data-analysis
+
+4. AI & Automation Engineering Path
+   - Course URL: https://www.yared-coding.com.et/courses/ai-career
+   - Core Focus: Artificial intelligence development, automation workflows, and machine learning systems
+   - Key Tools: Python, Jupyter Notebook, N8N, PyTorch, TensorFlow, OpenAI API, Hugging Face
+   - Career Outcomes: AI Developer, Automation Engineer, Machine Learning Specialist
+   - Sub-Courses:
+        - Basics of AI (1 month, 8,000 ETB)
+          Focus: Learn core AI concepts and prompting techniques
+          URL: https://www.yared-coding.com.et/courses/ai-career/
+        - Applied AI for Career Dev (2 months, 10,000 ETB)
+          Focus: Practical AI & automation training to build career-ready skills
+          URL: https://www.yared-coding.com.et/courses/ai-career
+        - Advanced AI Workflows (3 months, 7,500 ETB/month)
+          Focus: Master production AI pipelines, orchestration, and scalable model deployment
+          URL: https://www.yared-coding.com.et/courses/ai-career
+
+Pathway Structure:
+Each learning path follows a progressive curriculum:
+- Foundation Level: Core concepts and essential tools
+- Intermediate Level: Practical applications and project development
+- Advanced Level: Real-world projects and portfolio building
+- Career Preparation: Interview readiness and job placement support
+
+Course Access & Registration:
+Students can directly register for any pathway using the specific course URLs provided above. Each course page contains detailed curriculum information, pricing, schedule options (online/in-person), and immediate registration capabilities.
+
+Additional Resources:
+- Blog & Tutorials: https://www.yared-coding.com.et/blog
+- Exercises & Projects: Available within each course dashboard after registration
+- Student Support: Accessible through course platforms and instructor office hours
+
+All pathways are designed to build from fundamentals to advanced project-based learning, ensuring graduates gain both technical expertise and practical career application knowledge. The structured approach allows students to master skills progressively while building a professional portfolio that demonstrates their capabilities to potential employers.

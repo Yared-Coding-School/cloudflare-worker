@@ -1,0 +1,164 @@
+Title: Software Engineering Career Path - Complete Overview
+
+The Software Engineering Career Path at Yared Coding School provides comprehensive training in full-stack development, preparing students for high-demand roles in web and mobile application development through practical, project-based learning.
+
+Core Focus Areas:
+- Frontend Development: Modern frameworks and user interface design
+- Backend Development: Server architecture, databases, and API development
+- Mobile Development: Cross-platform mobile applications
+- DevOps & Deployment: Cloud hosting, containerization, and CI/CD
+- Software Architecture: Scalable system design and best practices
+
+Curriculum Structure:
+The path follows a progressive learning journey from fundamentals to advanced specialization:
+
+Foundation Level (Months 1-2):
+- Computer Science Fundamentals (CS50)
+- HTML5, CSS3, and JavaScript ES6+
+- Git version control and collaborative development
+- Responsive web design and accessibility standards
+
+Intermediate Level (Months 3-6):
+- Frontend Specialization:
+  * React.js with Hooks and Context API
+  * TypeScript for type-safe development
+  * Next.js for production-grade applications
+  * State management and component architecture
+
+- Backend Specialization:
+  * Node.js runtime environment
+  * Express.js framework and RESTful APIs
+  * MySQL and PostgreSQL database management
+  * Authentication and authorization systems
+
+Advanced Level (Months 7-9):
+- Full-Stack Integration:
+  * Connecting frontend and backend systems
+  * GraphQL API development
+  * Real-time applications with WebSockets
+  * Microservices architecture
+
+- Mobile Development:
+  * React Native for cross-platform apps
+  * Mobile UI/UX principles
+  * Native module integration
+  * App store deployment
+
+- DevOps & Production:
+  * Docker containerization
+  * Cloud deployment (AWS/Vercel)
+  * CI/CD pipeline setup
+  * Performance optimization
+
+Key Tools & Technologies:
+- Development: VS Code, IntelliJ, Git, GitHub
+- Frontend: React, Next.js, TypeScript, Tailwind CSS
+- Backend: Node.js, Express, NestJS, GraphQL
+- Databases: MySQL, PostgreSQL, MongoDB
+- Mobile: React Native, Expo
+- DevOps: Docker, AWS, Vercel, GitHub Actions
+- Testing: Jest, React Testing Library, Postman
+
+Sub-Courses & Specializations:
+1. Introduction to Computer Science (CS50)
+   - Duration: 12 weeks
+   - Price: 4,000 ETB per month
+   - Focus: Computational thinking, algorithms, data structures
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+2. Frontend Development Professional
+   - Duration: 3 months
+   - Price: 4,000 ETB per month
+   - Focus: Modern JavaScript, React ecosystem, UI/UX principles
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+3. Backend Development Professional
+   - Duration: 3 months
+   - Price: 4,000 ETB per month
+   - Focus: Server-side programming, databases, API design
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+4. Mobile App Development
+   - Duration: 2 months
+   - Price: 4,000 ETB per month
+   - Focus: Cross-platform development with React Native
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+5. Full-Stack Development Mastery
+   - Duration: 4 months
+   - Price: 4,000 ETB per month
+   - Focus: End-to-end application development and deployment
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+6. DevOps & Cloud Engineering
+   - Duration: 2 months
+   - Price: 5,000 ETB per month
+   - Focus: Deployment strategies, cloud infrastructure, automation
+   - URL: https://www.yared-coding.com.et/courses/software-engineering/
+
+Learning Methodology:
+- Project-Based Approach: Each concept learned through hands-on projects
+- Code Reviews: Regular feedback from instructors and peers
+- Agile Development: Real-world development workflows and collaboration
+- Portfolio Building: Every student graduates with 5+ production-ready projects
+- Industry Best Practices: Code quality, testing, and documentation standards
+
+Real-World Projects Students Build:
+- E-commerce platform with payment integration
+- Social media application with real-time features
+- Task management system with team collaboration
+- Mobile app with offline functionality
+- API-driven web service with authentication
+- Cloud-deployed full-stack application
+
+Career Outcomes:
+- Full-Stack Developer
+- Frontend Developer
+- Backend Developer
+- Mobile App Developer
+- Software Engineer
+- DevOps Engineer
+- Technical Lead
+
+Job Ready Skills:
+- Proficiency in modern JavaScript and TypeScript
+- Experience with React and Node.js ecosystems
+- Database design and management
+- API development and integration
+- Version control and collaborative coding
+- Deployment and DevOps practices
+- Problem-solving and algorithmic thinking
+
+Support Systems:
+- Dedicated mentor guidance throughout the program
+- Code review sessions and technical interviews
+- Career preparation and interview coaching
+- Portfolio development and GitHub profile optimization
+- Job placement assistance and industry connections
+
+Prerequisites:
+- Basic computer literacy
+- No prior programming experience required
+- Dedication to 15-20 hours per week of study
+- Access to a computer and stable internet
+
+Graduation Requirements:
+- Completion of all course projects
+- Passing score on final assessment
+- Deployed portfolio of projects
+- Active GitHub profile with clean code
+
+Pathway Completion:
+Upon completing the Software Engineering path, students receive:
+- Yared Coding School Software Engineering International Certificate
+- Professional portfolio with 5+ deployed projects
+- Career readiness assessment and certification
+- Alumni network access and continued learning resources
+
+Registration & Enrollment:
+- Start Dates: Rolling admissions every month
+- Format: Online and in-person options available
+- Payment: Flexible payment plans and financing options
+- Next Cohort: Check website for current availability
+
+The Software Engineering Career Path is designed to transform beginners into job-ready developers through a structured, practical curriculum that mirrors real-world development workflows and industry standards.

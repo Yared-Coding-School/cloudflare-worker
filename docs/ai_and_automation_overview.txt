@@ -1,0 +1,214 @@
+Title: AI and Automation Career Path - Complete Overview
+
+The AI and Automation Career Path at Yared Coding School provides comprehensive training in artificial intelligence and workflow automation, preparing students for cutting-edge roles in AI development, automation engineering, and intelligent system design.
+
+Core Focus Areas:
+- Artificial Intelligence Fundamentals: Machine learning, deep learning, and AI concepts
+- Automation Engineering: Workflow automation and process optimization
+- Natural Language Processing: Text analysis and language model applications
+- Computer Vision: Image recognition and processing
+- AI Deployment: Production-ready AI system implementation
+- Local Language AI: Special focus on Ethiopian languages and contexts
+
+Curriculum Structure:
+The path follows a progressive learning journey from fundamentals to advanced specialization:
+
+Foundation Level (Months 1-2):
+- Python Programming for AI
+- Mathematics for Machine Learning
+- AI Fundamentals and Ethics
+- Data Preprocessing and Analysis
+- Introduction to Machine Learning
+
+Intermediate Level (Months 3-5):
+- Machine Learning Algorithms:
+  * Supervised learning (classification, regression)
+  * Unsupervised learning (clustering, dimensionality reduction)
+  * Model evaluation and validation
+  * Feature engineering and selection
+
+- Natural Language Processing:
+  * Text preprocessing and tokenization
+  * Sentiment analysis and text classification
+  * Named Entity Recognition (NER)
+  * Amharic and local language processing
+
+- Workflow Automation:
+  * N8N workflow automation platform
+  * API integrations and webhooks
+  * Automated data pipelines
+  * Business process automation
+
+Advanced Level (Months 6-8):
+- Deep Learning and Neural Networks:
+  * PyTorch and TensorFlow frameworks
+  * Neural network architectures
+  * Transfer learning and fine-tuning
+  * Model optimization and deployment
+
+- Advanced AI Applications:
+  * Computer vision and image recognition
+  * Speech recognition and synthesis
+  * Recommendation systems
+  * AI agent development with LangGraph
+
+- Production AI Systems:
+  * FastAPI and Flask for model serving
+  * Cloud deployment and scaling
+  * MLOps practices
+  * Monitoring and maintenance
+
+Key Tools & Technologies:
+- Programming: Python, Jupyter Notebook, JupyterLab
+- Machine Learning: PyTorch, TensorFlow, scikit-learn, Keras
+- NLP: Hugging Face Transformers, NLTK, spaCy
+- Automation: N8N, LangGraph, OpenAI API, Google AI
+- Deployment: FastAPI, Flask, Docker, AWS
+- Development: VS Code, Git, GitHub, Postman
+
+Sub-Courses & Specializations:
+
+1. Basics of AI
+   - Duration: 1 month
+   - Price: 8,000 ETB
+   - Focus: Core AI concepts, prompt engineering, and introductory applications
+   - URL: https://www.yared-coding.com.et/courses/ai-career/
+
+2. Applied AI for Career Development
+   - Duration: 2 months
+   - Price: 10,000 ETB
+   - Focus: Practical AI implementation for business and career growth
+   - URL: https://www.yared-coding.com.et/courses/ai-career/
+
+3. Advanced AI Workflows
+   - Duration: 3 months
+   - Price: 15,000 ETB
+   - Focus: Production AI systems, orchestration, and scalable deployment
+   - URL: https://www.yared-coding.com.et/courses/ai-career/
+
+4. Natural Language Processing Specialization
+   - Duration: 2 months
+   - Price: 12,000 ETB
+   - Focus: Text analysis, language models, and local language applications
+   - URL: https://www.yared-coding.com.et/courses/ai-career/
+
+5. AI Automation Engineering
+   - Duration: 2 months
+   - Price: 11,000 ETB
+   - Focus: Workflow automation, system integration, and process optimization
+   - URL: https://www.yared-coding.com.et/courses/ai-career/
+
+Learning Methodology:
+- Project-Based Learning: Real-world AI projects from concept to deployment
+- Hands-On Labs: Practical exercises with industry-standard tools
+- Case Studies: Analysis of successful AI implementations
+- Collaborative Projects: Team-based AI system development
+- Portfolio Development: Building a comprehensive AI project portfolio
+- Industry Mentorship: Guidance from experienced AI practitioners
+
+Real-World Projects Students Build:
+- Amharic Text Classification System
+- Automated Customer Service Chatbot
+- Image Recognition Application
+- Predictive Analytics Dashboard
+- Workflow Automation System
+- AI-Powered Recommendation Engine
+- Speech-to-Text Conversion System
+- Intelligent Document Processing
+- AI Agent for Business Processes
+
+Industry Applications:
+- AI solutions for Ethiopian businesses and organizations
+- Automation of repetitive business processes
+- Local language AI applications
+- Customer service and support automation
+- Data analysis and prediction systems
+- Content generation and optimization
+- Intelligent document processing
+- Predictive maintenance systems
+
+Career Outcomes:
+- AI Engineer
+- Machine Learning Engineer
+- Automation Specialist
+- NLP Engineer
+- AI Product Manager
+- Data Scientist (AI focus)
+- AI Research Engineer
+- Business Automation Consultant
+
+Job Ready Skills:
+- Python programming for AI and machine learning
+- Machine learning model development and deployment
+- Natural language processing techniques
+- Workflow automation design and implementation
+- AI system architecture and design
+- Model evaluation and optimization
+- Cloud deployment of AI systems
+- Ethical AI development practices
+
+Technical Competencies:
+- Proficiency in PyTorch and TensorFlow
+- Experience with Hugging Face ecosystem
+- N8N workflow automation expertise
+- API development and integration
+- Model serving and deployment
+- Data preprocessing for AI
+- Performance optimization techniques
+- MLOps and production monitoring
+
+Special Local Focus:
+- Amharic and local language NLP
+- AI solutions for Ethiopian market needs
+- Cultural context in AI applications
+- Local business process automation
+- Ethiopian data set utilization
+- Regional AI ethics and considerations
+
+Support Systems:
+- Dedicated AI and automation mentors
+- Regular project review and code sessions
+- Career coaching for AI roles
+- Portfolio development guidance
+- Industry networking events
+- Job placement assistance
+- Access to AI research resources
+
+Prerequisites:
+- Basic programming knowledge (Python preferred)
+- Mathematical foundation (algebra, statistics)
+- Logical problem-solving skills
+- No prior AI experience required
+- Dedication to 15-20 hours per week of study
+- Access to a computer and stable internet
+
+Graduation Requirements:
+- Completion of all core AI projects
+- Passing score on comprehensive AI assessment
+- Deployed AI application portfolio
+- Capstone project demonstrating end-to-end AI solution
+- Technical documentation and presentation
+
+Pathway Completion:
+Upon completing the AI and Automation path, students receive:
+- Yared Coding School AI and Automation Professional Certificate
+- Comprehensive portfolio of AI projects
+- Career readiness certification
+- Industry-recognized skills validation
+- Alumni network membership
+- Continuing education opportunities
+
+Industry Recognition:
+- Certifications trusted by technology employers
+- Skills aligned with global AI industry standards
+- Portfolio demonstrating practical AI capabilities
+- Preparation for international remote work opportunities
+
+Registration & Enrollment:
+- Start Dates: Monthly cohort beginnings
+- Format: Online and in-person options available
+- Payment: Flexible payment plans and installment options
+- Support: Dedicated AI instructor support
+- Next Cohort: Current availability on website
+
+The AI and Automation Career Path transforms students into proficient AI professionals capable of designing, building, and deploying intelligent systems that solve real-world problems, with special emphasis on applications relevant to Ethiopian and African contexts.

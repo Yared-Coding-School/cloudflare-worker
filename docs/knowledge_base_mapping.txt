@@ -1,0 +1,25 @@
+Title: Knowledge Base Mapping (RAG Sources)
+
+Purpose:
+This document describes the organization of the RAG system’s knowledge sources.
+
+Primary Knowledge Domains:
+1. Digital Marketing
+2. Software Engineering
+3. Data Analytics
+4. Artificial Intelligence
+5. DevOps and Cloud Deployment
+6. School and Tutoring Information
+
+Data Flow:
+- All .txt documents are chunked and embedded using Sentence Transformers
+- Stored in Supabase (pgvector)
+- Retrieved by semantic similarity for relevant responses
+
+Retrieval Rules:
+1. When a question relates to “how to learn,” prioritize persona and guide documents
+2. When a question relates to technical subjects, retrieve corresponding course docs
+3. When unclear, blend both (persona + course) to balance tone and accuracy
+
+Outcome:
+The tutor’s responses combine factual knowledge (from course docs) with the school’s teaching voice (from persona docs).
