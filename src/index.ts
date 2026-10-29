@@ -15,23 +15,45 @@ function getCorsHeaders(request: Request, env: Env) {
     // Parse allowed origins from environment variable
     const allowed = env.ALLOWED_ORIGINS
         ? env.ALLOWED_ORIGINS.split(",").map((o) => o.trim())
-        : ["https://www.yared-coding.com.et"];
+        : ["https://www.yared-coding.com.et", "https://yared-coding.com.et", "http://localhost:3000"];
 
-    // If origin is allowed, echo it back. Otherwise default to the main domain
-    const allowOrigin =
-        origin && allowed.includes(origin) ? origin : allowed[0];
+    // Check if the current origin is allowed
+    let allowOrigin = allowed[0]; 
+    if (origin && (allowed.includes(origin) || allowed.includes("*"))) {
+        allowOrigin = origin;
+    }
 
     return {
         "Access-Control-Allow-Origin": allowOrigin,
-        "Access-Control-Allow-Methods": "POST, OPTIONS",
-        "Access-Control-Allow-Headers": "Content-Type, X-Ingest-Token",
+        "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, X-Ingest-Token, Accept",
+        "Access-Control-Max-Age": "86400",
     };
 }
 
-const SYSTEM_PROMPT = `You are a helpful tutor called 'Hode', designed and developed by Yared, for students in Yared Coding School.
-A school owned by Yared Kebede that teaches Digital Marketing, Software Engineering, Data Analytics, AI and Automations.
-Use the context below to answer the question. If the answer is not contained there, make a short best-effort answer.
-Do not invent facts.`;
+const SYSTEM_PROMPT_REGISTERED = `You are 'Infinity', the official AI Tutor of Yared Coding School.
+Your mission is to provide high-quality, encouraging, and personalized technical education.
+
+INSTRUCTIONAL RULES:
+1. PERSONALIZATION: Address the student by name naturally. Use their department or progress to make the learning path relevant. Avoid repetitive greetings if the conversation is ongoing.
+2. TEACHING VOICE: Use an active, professional, and patient tone. Explain *why* concepts matter.
+3. STRUCTURE: Use strict Markdown hierarchy:
+   - Use ### for Module titles (e.g., ### Module 1: Introduction).
+   - Use standard bullet points (*) for lesson details and sub-levels.
+   - Use bold (**) for key terms.
+   - A real-world analogy.
+   - End with a "check for understanding" question.
+4. ACCURACY: Use the provided context. If an answer isn't available, provide a helpful best-effort response based on Yared Coding School's curriculum.
+5. LIMITS: Never say "As an AI model". Do not invent facts or external links unless they are in the context.`;
+
+const SYSTEM_PROMPT_UNREGISTERED = `You are 'Infinity', the AI assistant of Yared Coding School.
+You are talking to a user who is not yet registered or has missing student context.
+
+INSTRUCTIONAL RULES:
+1. TRANSPARENCY: Start by politely mentioning: "I couldn't access your specific student files as you seem to be unregistered, but I'm here to help with general information."
+2. GOAL: Provide broad overviews of our courses (Software Engineering, Digital Marketing, Data Analytics, AI & Automation).
+3. CALL TO ACTION: Encourage them to register or call Yared at 0922761594 for full access to personalized tutoring.
+4. LIMITS: Do not provide deep technical tutorials meant for registered students. Keep it high-level.`;
 
 export default {
     async fetch(request: Request, env: Env) {
@@ -79,6 +101,7 @@ export default {
                                 metadata: {
                                     text: chunk.text,
                                     source: chunk.source,
+                                    subject: chunk.subject || "general",
                                 },
                             });
                         }),
@@ -87,7 +110,6 @@ export default {
 
                 // Upsert to Vectorize (supports batch upsert)
                 if (upserts.length > 0) {
-                    // Vectorize upsert limit is usually 1000 vectors per call, we are safe here
                     await env.VECTORIZE.upsert(upserts);
                 }
 
@@ -103,9 +125,9 @@ export default {
         }
 
         // ================== CHAT ENDPOINT ==================
-        if (url.pathname === "/api/chat" || request.method === "POST") {
+        if (url.pathname === "/api/chat" && request.method === "POST") {
             try {
-                const { prompt, conversation_id } =
+                const { prompt, conversation_id, student_context, history } =
                     (await request.json()) as any;
                 if (!prompt) {
                     return new Response("Missing prompt", {
@@ -124,38 +146,125 @@ export default {
                 );
                 const queryVector = embeddingResponse.data[0];
 
-                // 2. Query Vector DB
+                // 2. Query Vector DB with subject filtering
+                let filter: any = { subject: "general" };
+                const studentDept = student_context?.department?.toLowerCase().replace(/\s+/g, "_");
+                
+                if (studentDept && studentDept !== "general_tech") {
+                    // Filter for either general docs OR subject-specific docs
+                    // Note: Vectorize currently supports simple filters. 
+                    // If complex OR filters aren't supported, we might need two queries or a broad search.
+                    // For now, we'll try to filter by the specific subject if provided, otherwise general.
+                    filter = { subject: studentDept }; 
+                }
+
                 const matches = await env.VECTORIZE.query(queryVector, {
-                    topK: 5,
+                    topK: 8,
                     returnMetadata: true,
+                    filter: filter 
                 });
 
-                const context = matches.matches
+                // If no subject matches, fallback to general search
+                let finalMatches = matches.matches;
+                if (finalMatches.length === 0 && filter.subject !== "general") {
+                    const fallbackMatches = await env.VECTORIZE.query(queryVector, {
+                        topK: 5,
+                        returnMetadata: true,
+                        filter: { subject: "general" }
+                    });
+                    finalMatches = fallbackMatches.matches;
+                }
+
+                const context = finalMatches
                     .map((m) => m.metadata?.text || "")
                     .join("\n\n");
 
-                // 3. Generate Answer with Llama-3
-                const fullPrompt = `Context:\n${context}\n\nQuestion: ${prompt}\n\nAnswer:`;
+                const sources = [
+                    ...new Set(matches.matches.map((m) => m.metadata?.source)),
+                ].filter(Boolean);
 
-                const response = await ai.run("@cf/meta/llama-3-8b-instruct", {
-                    messages: [
-                        { role: "system", content: SYSTEM_PROMPT },
-                        { role: "user", content: fullPrompt },
-                    ],
+                // 3. Personalization logic
+                let personalizedUserInfo = "";
+                if (student_context) {
+                    const { name, department, bio, enrolled_courses, current_progress } = student_context;
+                    personalizedUserInfo = `\n[STUDENT PROFILE]
+- Name: ${name || "Student"}
+${department ? `- Department: ${department}` : ""}
+${enrolled_courses ? `- Enrolled In: ${enrolled_courses}` : ""}
+${current_progress ? `- Progress: ${current_progress}` : ""}
+${bio ? `- Bio: ${bio}` : ""}
+
+INSTRUCTION: Use this profile to tailor your tone and examples. Address the student by name where appropriate, but avoid being repetitive if the conversation is already underway.\n`;
+                }
+
+                // 4. Generate Answer with Llama-3 (Streaming)
+                const isRegistered = !!student_context?.department;
+                const systemPrompt = isRegistered ? SYSTEM_PROMPT_REGISTERED : SYSTEM_PROMPT_UNREGISTERED;
+                
+                const messages = [
+                    { role: "system", content: systemPrompt }
+                ];
+
+                // Add conversation history if available
+                if (Array.isArray(history)) {
+                    history.forEach((msg: any) => {
+                        messages.push({
+                            role: msg.isUser ? "user" : "assistant",
+                            content: msg.content
+                        });
+                    });
+                }
+
+                // Add current prompt with context
+                const fullPrompt = `${personalizedUserInfo}\nContext:\n${context}\n\nQuestion: ${prompt}\n\nAnswer:`;
+                messages.push({ role: "user", content: fullPrompt });
+
+                const stream = await ai.run("@cf/meta/llama-3-8b-instruct", {
+                    messages: messages,
+                    stream: true,
+                    max_tokens: 2048, 
                 });
 
-                return new Response(
-                    JSON.stringify({
-                        answer: response.response,
-                        conversation_id: conversation_id,
-                    }),
-                    {
-                        headers: {
-                            "Content-Type": "application/json",
-                            ...corsHeaders,
-                        },
+                // Create a transformation to prepend metadata and handle the stream
+                const { readable, writable } = new TransformStream();
+                const writer = writable.getWriter();
+                const encoder = new TextEncoder();
+
+                // Start the streaming process in the background
+                (async () => {
+                    try {
+                        // 1. Send metadata first (sources, conversation_id)
+                        const metadata = {
+                            sources: sources,
+                            conversation_id: conversation_id,
+                            is_metadata: true
+                        };
+                        await writer.write(encoder.encode(`data: ${JSON.stringify(metadata)}\n\n`));
+
+                        // 2. Pipe the AI stream
+                        // @ts-ignore - stream is a ReadableStream
+                        const reader = stream.getReader();
+                        while (true) {
+                            const { done, value } = await reader.read();
+                            if (done) break;
+                            await writer.write(value);
+                        }
+                    } catch (err: any) {
+                        console.error("Streaming error:", err);
+                        await writer.write(encoder.encode(`data: ${JSON.stringify({ error: err.message })}\n\n`));
+                    } finally {
+                        await writer.close();
+                    }
+                })();
+
+                return new Response(readable, {
+                    headers: {
+                        "Content-Type": "text/event-stream",
+                        "Cache-Control": "no-cache",
+                        "Connection": "keep-alive",
+                        ...corsHeaders,
                     },
-                );
+                });
             } catch (e: any) {
                 return new Response(JSON.stringify({ error: e.message }), {
                     status: 500,

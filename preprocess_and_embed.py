@@ -107,13 +107,18 @@ def process_file(p: Path):
 
 def main():
     all_rows = []
-    for p in sorted(DOCS_DIR.glob("*.txt")):
+    # Support recursive glob for subdirectories
+    for p in sorted(DOCS_DIR.rglob("*.txt")):
         rows = process_file(p)
+        # Add subject from front-matter if present, else default to 'general'
+        for row in rows:
+            subject = row.get("meta", {}).get("subject", "general")
+            row["subject"] = subject
         all_rows.extend(rows)
     with OUT.open("w", encoding="utf-8") as f:
         for r in all_rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print("Wrote", OUT, "with", len(all_rows), "chunks")
+    print(f"Wrote {OUT} with {len(all_rows)} chunks")
 
 if __name__ == "__main__":
     main()

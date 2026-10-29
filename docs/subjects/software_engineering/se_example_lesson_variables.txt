@@ -1,0 +1,33 @@
+---
+title: Understanding Variables in Software Engineering
+subject: Software Engineering
+level: Beginner
+---
+
+# Introduction to Variables
+
+Imagine you are in a library. To remember where you put a specific book, you might put a sticky note on the shelf that says "History Books". In programming, a **Variable** is like that shelf with a label. It's a container used to store information so we can use it later.
+
+### Why do we need variables?
+Without variables, our programs wouldn't be able to "remember" anything. They are the building blocks of any dynamic application.
+
+### How to use them (Step-by-Step)
+
+1. **Naming (Declaration)**: Give your container a clear, descriptive name. 
+   - Good: `studentName`, `totalPrice`
+   - Bad: `x`, `thing1`
+
+2. **Assigning a Value**: Put information inside the container.
+   - Example (JavaScript): `let studentName = "Abebe";`
+
+3. **Retrieving**: Use the label to get the information back.
+   - Example: `console.log(studentName);` // Output: Abebe
+
+### Real-World Analogy
+Think of a variable like a **Phone Contact**. 
+- The **Name** of the contact (e.g., "Yared") is the variable name.
+- The **Phone Number** (e.g., "0911...") is the data stored inside.
+When you want to call Yared, you don't need to remember his number; you just look for the name "Yared".
+
+### Practice Exercise
+Try to think of 3 things in your daily life that act like variables. For example, your "wallet" is a variable that stores "money". What else can you think of?

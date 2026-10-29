@@ -1,9 +1,13 @@
-Title: About Yared Coding School
+---
+subject: general
+---
 
-Founded by Yared Kebede, Yared Coding School provides practical education in technology and digital careers. 
+Title: About Yared Tech School
+
+Founded by Yared Kebede, Yared Tech School provides practical education in technology and digital careers. 
 The school integrates teaching, real-world projects, and AI-driven learning tools.
 
-Yared Coding School is a tech training institute in Addis Ababa, Ethiopia, designed to help students launch careers in the local and international tech industry. It offers practical, job-focused programs in high-demand fields .
+Yared Tech School is a tech training institute in Addis Ababa, Ethiopia, designed to help students launch careers in the local and international tech industry. It offers practical, job-focused programs in high-demand fields .
 
 Program Subject	Key Tools and Technologies
 Software Engineering - VS Code, IntelliJ, Git, GitHub, Docker, Node.js, npm/yarn/pnpm, TypeScript, React, Next.js 
@@ -12,14 +16,10 @@ AI and Automation -	Python, Jupyter Notebook, N8N, APIs, Langgraph, PyTorch, Ten
 Data Analysis -	Python, pandas, numpy, matplotlib, MySQL, Power BI, Microsoft Excel, Google Sheets, PostgreSQL, JupyterLab 
 
 Teaching Approach and School Overview
-Yared Coding School emphasizes a practical and supportive learning environment to bridge the gap between education and employment .
-
+Yared Tech School emphasizes a practical and supportive learning environment to bridge the gap between education and employment.
 Founder's Expertise: The school was founded by Yared Kebede, a certified expert in Digital Marketing, Software Engineering, and Data Analytics .
-
 Learning Philosophy: The teaching approach focuses on breaking down complex concepts, hands-on projects, and real-world application. It also integrates AI tools to make learning more efficient .
-
 Flexible Learning: Classes are available both online and in-person at their campus in Megenagna, Addis Ababa .
-
 Career Support: The school provides career guidance and job-prep support. Course projects are designed to be portfolio-ready to help graduates find relevant roles or freelance opportunities .
 
 

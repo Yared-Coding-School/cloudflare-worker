@@ -1,0 +1,18 @@
+---
+subject: digital_marketing
+type: overview
+---
+
+# Digital Marketing Overview
+Digital marketing is the component of marketing that uses the internet and online-based digital technologies such as desktop computers, mobile phones and other digital media and platforms to promote products and services.
+
+## Key Pillars
+1. Search Engine Optimization (SEO): The process of improving your site to increase its visibility when people search for products or services.
+2. Content Marketing: Creating and sharing online material (such as videos, blogs, and social media posts) that does not explicitly promote a brand but is intended to stimulate interest in its products or services.
+3. Social Media Marketing: The use of social media platforms and websites to promote a product or service.
+4. Pay-Per-Click (PPC): A model of internet advertising used to drive traffic to websites, in which an advertiser pays a publisher when the ad is clicked.
+5. Affiliate Marketing: A type of performance-based marketing in which a business rewards one or more affiliates for each visitor or customer brought by the affiliate's own marketing efforts.
+6. Email Marketing: The act of sending a commercial message, typically to a group of people, using email.
+
+## Why Digital Marketing Matters
+In today's world, consumers are increasingly online. Digital marketing allows businesses to reach their target audience more effectively, track performance in real-time, and adjust strategies based on data-driven insights.

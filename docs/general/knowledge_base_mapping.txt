@@ -1,3 +1,7 @@
+---
+subject: general
+---
+
 Title: Knowledge Base Mapping (RAG Sources)
 
 Purpose:

@@ -1,6 +1,10 @@
+---
+subject: ai_automation
+---
+
 Title: AI and Automation Career Path - Complete Overview
 
-The AI and Automation Career Path at Yared Coding School provides comprehensive training in artificial intelligence and workflow automation, preparing students for cutting-edge roles in AI development, automation engineering, and intelligent system design.
+The AI and Automation Career Path at Yared Tech School provides comprehensive training in artificial intelligence and workflow automation, preparing students for cutting-edge roles in AI development, automation engineering, and intelligent system design.
 
 Core Focus Areas:
 - Artificial Intelligence Fundamentals: Machine learning, deep learning, and AI concepts
@@ -191,7 +195,7 @@ Graduation Requirements:
 
 Pathway Completion:
 Upon completing the AI and Automation path, students receive:
-- Yared Coding School AI and Automation Professional Certificate
+- Yared Tech School AI and Automation Professional Certificate
 - Comprehensive portfolio of AI projects
 - Career readiness certification
 - Industry-recognized skills validation

@@ -1,8 +1,12 @@
-Title: How to Study with the AI Tutor (Hode) - Complete Guide
+---
+subject: general
+---
 
-Hode is Yared Coding School's advanced AI-powered teaching assistant that provides personalized, 24/7 academic support to help students understand complex concepts, explore course materials, and improve their learning outcomes.
+Title: How to Study with the AI Tutor (Infinity) - Complete Guide
 
-What Hode Can Do For You:
+Infinity is Yared Tech School's advanced AI-powered teaching assistant that provides personalized, 24/7 academic support to help students understand complex concepts, explore course materials, and improve their learning outcomes.
+
+What Infinity Can Do For You:
 - Answer specific questions about your lessons, projects, and assignments
 - Provide detailed explanations of complex programming concepts and theories
 - Help debug code and explain error messages in simple terms
@@ -12,15 +16,15 @@ What Hode Can Do For You:
 - Offer guidance on best practices and industry standards
 - Help prepare for exams and technical interviews
 
-How Hode Works:
-Hode uses Retrieval-Augmented Generation (RAG) technology, which means it's directly connected to Yared Coding School's complete curriculum database including:
+How Infinity Works:
+Infinity uses Retrieval-Augmented Generation (RAG) technology, which means it's directly connected to Yared Tech School's complete curriculum database including:
 - All course materials, lesson notes, and documentation
 - Programming examples and project guidelines
 - Previous student questions and explanations
 - Instructor notes and teaching materials
 - Technical documentation and best practice guides
 
-This ensures that Hode's answers are always based on accurate, up-to-date course content rather than generic information.
+This ensures that Infinity's answers are always based on accurate, up-to-date course content rather than generic information.
 
 Best Practices for Optimal Results:
 1. Be Specific: Instead of "I don't understand React," ask "Can you explain how React hooks like useState work with examples?"
@@ -28,28 +32,28 @@ Best Practices for Optimal Results:
 3. Use Step-by-Step Requests: Ask for explanations in stages rather than all at once
 4. Request Examples: Always ask for practical code examples to reinforce theoretical concepts
 5. Follow Up: Don't hesitate to ask clarifying questions if an explanation isn't clear
-6. Combine Resources: Use Hode alongside course videos, documentation, and practical exercises
+6. Combine Resources: Use Infinity alongside course videos, documentation, and practical exercises
 
 Advanced Features:
-- Multi-language Support: Hode can explain concepts in both English and Amharic
+- Multi-language Support: Infinity can explain concepts in both English and Amharic
 - Code Analysis: Paste your code and get specific feedback and improvement suggestions
 - Project Guidance: Get architectural advice and best practices for your course projects
 - Exam Preparation: Generate custom practice questions based on your weak areas
 - Career Advice: Get guidance on how to apply your learning to real-world job scenarios
 
 Integration with n8n Automated Exam System:
-Hode works alongside Yared Coding's n8n automated examination and feedback system. After completing automated assessments through n8n, you can use Hode to:
+Infinity works alongside Yared Coding's n8n automated examination and feedback system. After completing automated assessments through n8n, you can use Infinity to:
 - Get detailed explanations for questions you answered incorrectly
 - Understand the reasoning behind correct answers
 - Request similar practice problems to reinforce learning
 - Receive personalized study recommendations based on your performance
 
-Getting the Most Out of Hode:
-- Regular Use: Engage with Hode daily while studying, not just when stuck
+Getting the Most Out of Infinity:
+- Regular Use: Engage with Infinity daily while studying, not just when stuck
 - Progressive Learning: Start with basic concepts and build up to complex topics
-- Practical Application: Always try to implement Hode's suggestions in actual code
-- Feedback Loop: Let Hode know which explanations were most helpful for continuous improvement
+- Practical Application: Always try to implement Infinity's suggestions in actual code
+- Feedback Loop: Let Infinity know which explanations were most helpful for continuous improvement
 
-Remember: Hode is designed to complement your learning journey, not replace hands-on practice. The most effective approach combines Hode's guidance with active coding, project work, and engagement with instructors and peers.
+Remember: Infinity is designed to complement your learning journey, not replace hands-on practice. The most effective approach combines Infinity's guidance with active coding, project work, and engagement with instructors and peers.
 
-For technical issues or suggestions about Hode, contact your course instructor or the school's technical support team.
+For technical issues or suggestions about Infinity, contact your course instructor or the school's technical support team.

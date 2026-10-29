@@ -1,9 +1,13 @@
-Title: School Overview - Yared Coding School
+---
+subject: general
+---
 
-Yared Coding School is a premier technology training institute based in Addis Ababa, Ethiopia, dedicated to bridging the gap between education and employment in the tech industry. Founded by certified expert Yared Kebede, the school provides practical, career-focused education that empowers students to launch successful careers in local and international tech markets.
+Title: School Overview - Yared Tech School
+
+Yared Tech School is a premier technology training institute based in Addis Ababa, Ethiopia, dedicated to bridging the gap between education and employment in the tech industry. Founded by certified expert Yared Kebede, the school provides practical, career-focused education that empowers students to launch successful careers in local and international tech markets.
 
 School Description:
-Yared Coding School specializes in hands-on, project-based technology education designed to meet the demands of today's digital economy. Located in Megenagna, Addis Ababa, the school offers both online and in-person learning options to accommodate diverse student needs. Our curriculum is constantly updated to reflect industry trends and employer requirements, ensuring graduates possess relevant, marketable skills.
+Yared Tech School specializes in hands-on, project-based technology education designed to meet the demands of today's digital economy. Located in Megenagna, Addis Ababa, the school offers both online and in-person learning options to accommodate diverse student needs. Our curriculum is constantly updated to reflect industry trends and employer requirements, ensuring graduates possess relevant, marketable skills.
 
 Core Focus Areas:
 - Practical skill development through real-world projects
@@ -31,13 +35,13 @@ Key Features:
 Infrastructure & Resources:
 - Modern campus facility in Megenagna, Addis Ababa
 - Comprehensive online learning platform
-- AI-powered tutoring system (Hode) for 24/7 academic support
+- AI-powered tutoring system (Infinity) for 24/7 academic support
 - n8n automated examination and feedback system
 - Access to latest development tools and software
 - Digital library and learning resources
 
 Career Outcomes:
-Graduates from Yared Coding School are prepared for roles including:
+Graduates from Yared Tech School are prepared for roles including:
 - Software Engineer (Full-Stack, Frontend, Backend)
 - Digital Marketing Specialist
 - Data Analyst and Business Intelligence Professional
@@ -64,9 +68,9 @@ Additional Resources:
 - Free Tutorials and Learning Materials: Accessible through blog
 - Career Guidance Sessions: Regularly scheduled for students
 
-Yared Coding School is committed to transforming tech education in Ethiopia by providing accessible, practical, and employment-focused training that enables students to build successful careers in the rapidly evolving technology sector.
+Yared Tech School is committed to transforming tech education in Ethiopia by providing accessible, practical, and employment-focused training that enables students to build successful careers in the rapidly evolving technology sector.
 
-Yared Coding School is a modern short-term training institution focused on teaching high-demand digital skills. 
+Yared Tech School is a modern short-term training institution focused on teaching high-demand digital skills. 
 Our mission is to equip students with practical knowledge for the technology and digital economy. 
 
 Key Focus Areas:
@@ -82,6 +86,6 @@ Core Philosophy:
 
 Learning Environment:
 - Online and offline hybrid model
-- AI tutor assistance (Hode)
+- AI tutor assistance (Infinity)
 - Live and recorded lessons
 - Personalized feedback and mentorship

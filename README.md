@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://www.yared-coding.com.et/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdlomcic7f%2Fimage%2Fupload%2Fv1760518779%2Flogo_d2e0fw.png&w=256&q=75" alt="Yared Coding School Logo" width="200"/>
+  <img src="https://www.yared-coding.com.et/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdlomcic7f%2Fimage%2Fupload%2Fv1760518779%2Flogo_d2e0fw.png&w=256&q=75" alt="Yared Tech School Logo" width="200"/>
 
 # DM AI Tutor
 
-### Edge-Native RAG Backend for Yared Coding School
+### Edge-Native RAG Backend for Yared Tech School
 
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 [![Llama 3](https://img.shields.io/badge/Model-Llama--3-blue?style=for-the-badge)](https://www.meta.ai/)
@@ -149,5 +149,5 @@ To add domains, update `ALLOWED_ORIGINS` in `src/index.ts`.
 ---
 
 <div align="center">
-  Built with ❤️ for <b>Yared Coding School</b>
+  Built with ❤️ for <b>Yared Tech School</b>
 </div>

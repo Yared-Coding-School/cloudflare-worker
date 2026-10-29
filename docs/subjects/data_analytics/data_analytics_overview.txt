@@ -1,6 +1,10 @@
+---
+subject: data_analytics
+---
+
 Title: Data Analysis Career Path - Complete Overview
 
-The Data Analysis Career Path at Yared Coding School equips students with comprehensive skills to transform raw data into actionable business intelligence, preparing them for high-demand roles in data-driven organizations across various industries.
+The Data Analysis Career Path at Yared Tech School equips students with comprehensive skills to transform raw data into actionable business intelligence, preparing them for high-demand roles in data-driven organizations across various industries.
 
 Core Focus Areas:
 - Data Wrangling and Cleaning: Preparing messy data for analysis
@@ -176,7 +180,7 @@ Graduation Requirements:
 
 Pathway Completion:
 Upon completing the Data Analysis path, students receive:
-- Yared Coding School Data Analysis Professional Certificate
+- Yared Tech School Data Analysis Professional Certificate
 - Comprehensive portfolio of analysis projects
 - Career readiness certification
 - Industry-recognized skills validation

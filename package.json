@@ -20,6 +20,7 @@
     "@cloudflare/ai": "^1.2.2",
     "@langchain/cloudflare": "^1.0.1",
     "@langchain/core": "^1.1.17",
+    "dotenv": "^17.4.2",
     "langchain": "^1.2.13"
   }
 }

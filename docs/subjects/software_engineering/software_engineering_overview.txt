@@ -1,6 +1,10 @@
+---
+subject: software_engineering
+---
+
 Title: Software Engineering Career Path - Complete Overview
 
-The Software Engineering Career Path at Yared Coding School provides comprehensive training in full-stack development, preparing students for high-demand roles in web and mobile application development through practical, project-based learning.
+The Software Engineering Career Path at Yared Tech School provides comprehensive training in full-stack development, preparing students for high-demand roles in web and mobile application development through practical, project-based learning.
 
 Core Focus Areas:
 - Frontend Development: Modern frameworks and user interface design
@@ -150,7 +154,7 @@ Graduation Requirements:
 
 Pathway Completion:
 Upon completing the Software Engineering path, students receive:
-- Yared Coding School Software Engineering International Certificate
+- Yared Tech School Software Engineering International Certificate
 - Professional portfolio with 5+ deployed projects
 - Career readiness assessment and certification
 - Alumni network access and continued learning resources

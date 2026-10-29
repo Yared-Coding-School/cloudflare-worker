@@ -2,6 +2,9 @@ const fs = require("fs");
 const path = require("path");
 const readline = require("readline");
 
+// Load .env file
+require("dotenv").config({ path: path.join(__dirname, "../.env") });
+
 // CONFIG
 const WORKER_URL = process.argv[2] || "http://localhost:8787";
 const FILE_PATH = path.join(__dirname, "../chunks.jsonl");

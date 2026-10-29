@@ -1,4 +1,8 @@
-Title: Learning Pathways at Yared Coding School
+---
+subject: general
+---
+
+Title: Learning Pathways at Yared Tech School
 
 Our courses are organized into four structured learning pathways, designed to take students from foundational concepts to advanced professional skills through progressive, project-based learning.
 
